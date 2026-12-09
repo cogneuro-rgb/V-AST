@@ -222,7 +222,9 @@
     // Header: light blue box with logo and title
     doc.setFillColor(230, 240, 255); doc.setDrawColor(153, 204, 255); doc.setLineWidth(1.2);
     doc.rect(L, y, W, 56, 'FD');
-    try { doc.addImage(window.VAST_LOGOS.header, 'JPEG', L + 20, y + 10, 35, 35); }
+    doc.setFillColor(255, 255, 255); doc.setDrawColor(153, 204, 255); doc.setLineWidth(0.8);
+    doc.roundedRect(L + 14, y + 3, 50, 50, 6, 6, 'FD');
+    try { doc.addImage(window.VAST_LOGOS.header, 'JPEG', L + 16, y + 5, 46, 46); }
     catch (e) { doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.text('CMC', L + 20, y + 34); }
     doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.setTextColor(0, 0, 0);
     doc.text('Vellore Aphasia Screening Task (VAST)', L + W / 5 + 10, y + 34);
